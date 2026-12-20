@@ -1,5 +1,5 @@
 # expressmail
-api for expressmail.app temprary email app for android/ios
+api for ilovetempmail.com temprary email app for android/ios
 # Example
 ```nim
 import asyncdispatch, expressmail, json
